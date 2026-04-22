@@ -1,0 +1,12 @@
+Phần 1: Tại sao spring-boot-starter-web được gọi là một "Starter"?
+ Nó giúp chúng ta không phải khai báo những thư viện nhỏ lẻ nào?
+
+vì nó đóng vai trò là một bộ khởi động (starter kit),
+ giúp đơn giản hóa quá trình thiết lập và xây dựng ứng dụng web với Spring Boot, bao gồm:
+   - Tập hợp các phụ thuộc (Dependencies) cần thiết: Thay vì phải khai báo riêng lẻ Spring MVC, Jackson (để xử lý JSON), Tomcat (máy chủ nhúng),...
+   - Tự động cấu hình (Auto-configuration): Khi starter này được thêm vào dự án, Spring Boot tự động nhận diện và
+        cấu hình các bean cần thiết cho một ứng dụng web.
+   - Tích hợp sẵn Web Server: Nó bao gồm sẵn Tomcat nhúng,
+    giúp ứng dụng có thể chạy trực tiếp như một file JAR độc lập mà không cần cài đặt web server bên ngoài
+   - Bắt đầu nhanh chóng (Fast Start): Nó giúp loại bỏ việc phải tìm kiếm các phiên bản thư viện tương thích.
+
